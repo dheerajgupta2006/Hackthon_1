@@ -1,0 +1,8 @@
+vendor_name,sustainability_score,carbon_neutral,renewable_energy,eco_certifications,recycled_materials_pct,waste_reduction_pct
+Choi Group,8.5,True,True,"ISO 14001, B Corp",75,80
+Bennett and Sons,7.8,True,False,ISO 14001,65,70
+Hanson and Sons,8.2,True,True,"ISO 14001, Fair Trade",70,75
+"Welch, Snow and Myers",7.5,False,True,Energy Star,60,65
+"Fields, Reyes and Robinson",6.8,False,False,None,45,50
+GreenVendor Ltd,9.2,True,True,"ISO 14001, B Corp",85,90
+EcoProducts,8.7,True,True,"ISO 14001, Fair Trade",75,80

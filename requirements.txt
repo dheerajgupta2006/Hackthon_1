@@ -1,0 +1,55 @@
+# Core Framework
+fastapi>=0.109.0
+uvicorn>=0.27.0
+streamlit>=1.31.0
+python-multipart>=0.0.6
+
+# LangChain & LangGraph
+langgraph>=0.0.26
+langchain>=0.1.6
+langchain-community>=0.0.20
+langchain-google-genai>=0.0.11
+
+# AI/ML Models
+transformers>=4.37.0
+torch>=2.2.0
+sentence-transformers>=2.3.0
+scikit-learn>=1.4.0
+
+# OCR & Document Processing
+pytesseract>=0.3.10
+pdf2image>=1.17.0
+Pillow>=10.0.0
+pypdf2>=3.0.0
+
+# Vector Stores & RAG
+chromadb>=0.4.22
+faiss-cpu>=1.8.0
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+openpyxl>=3.1.0
+
+# Redis & Caching
+redis>=5.0.0
+cachetools>=5.3.0
+
+# Blockchain
+web3>=6.15.0
+
+# Bias & Fairness
+aif360>=0.5.0
+
+# Google Services
+google-generativeai>=0.3.0
+google-auth>=2.27.0
+google-api-python-client>=2.116.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+httpx>=0.26.0
+aiofiles>=23.2.0
+plotly>=5.18.0

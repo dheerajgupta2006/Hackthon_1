@@ -1,0 +1,17 @@
+PO_Number,Vendor_Name,SKU,Quantity_Ordered,Unit_Price,PO_Date,Approval_Status
+PO-00001,"Welch, Snow and Myers",SKU-0009,72,97.3,12-08-2025,Approved
+PO-00002,Choi Group,SKU-0009,58,57.26,27-08-2025,Approved
+PO-00002,Choi Group,SKU-0010,54,9.06,27-08-2025,Approved
+PO-00003,Hanson and Sons,SKU-0003,12,39.72,29-09-2025,Pending
+PO-00004,Hanson and Sons,SKU-0008,48,33.86,29-10-2025,Approved
+PO-00005,"Fields, Reyes and Robinson",SKU-0002,38,27.3,17-09-2025,Approved
+PO-00005,"Fields, Reyes and Robinson",SKU-0008,70,84.97,17-09-2025,Approved
+PO-00006,"Welch, Snow and Myers",SKU-0001,41,33.06,01-09-2025,Approved
+PO-00006,"Welch, Snow and Myers",SKU-0008,76,58.77,01-09-2025,Approved
+PO-00007,Bennett and Sons,SKU-0007,76,29.68,21-08-2025,Pending
+PO-00007,Bennett and Sons,SKU-0006,96,25.36,21-08-2025,Approved
+PO-00008,"Fields, Reyes and Robinson",SKU-0005,14,98.42,20-10-2025,Pending
+PO-00008,"Fields, Reyes and Robinson",SKU-0009,94,41.99,20-10-2025,Approved
+PO-00009,"Fields, Reyes and Robinson",SKU-0008,6,37.18,24-10-2025,Pending
+PO-00010,Hanson and Sons,SKU-0007,8,53.09,14-08-2025,Approved
+PO-00010,Hanson and Sons,SKU-0003,69,93.25,14-08-2025,Pending

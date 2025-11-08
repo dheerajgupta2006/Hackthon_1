@@ -1,0 +1,4 @@
+Invoice_Number,PO_Number,Product_ID,Quantity_Inv,Price_Inv,Line_Total_Inv
+INV-001,PO-001,PROD-001,10,50.00,500.00
+INV-001,PO-001,PROD-002,5,100.00,500.00
+INV-002,PO-002,PROD-003,20,25.00,500.00

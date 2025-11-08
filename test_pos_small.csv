@@ -1,0 +1,6 @@
+PO_Number,Product_ID,Vendor_Name,Quantity_Ordered,Unit_Price,Date,Status
+PO-001,PROD-A,Vendor A,50,10.00,2025-01-10,Approved
+PO-001,PROD-B,Vendor A,50,20.00,2025-01-10,Approved
+PO-002,PROD-C,Vendor B,75,15.00,2025-01-11,Approved
+PO-002,PROD-D,Vendor B,250,5.00,2025-01-11,Approved
+PO-003,PROD-E,Vendor C,150,7.50,2025-01-12,Approved
